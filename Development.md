@@ -17,14 +17,14 @@
         - Select on the menu bar, Terminal > New Terminal
 3. Run `npm i`
 
-## To run the extension
+# Running the Extension
 1. Have a terminal open and make sure that it is in the root directory
 2. Run `npm run compile`. This will compile the TypeScript files.
 3. Run `npm run watch`. This will reload the extension if you make any changes to the files.
 4. Run the extension by pressing the F5 key 
     - You can also select the "Run and Debug" tab, then select "Run Extension" and press the green play button
 
-## Alternative
+# Alternative
 Instead of cloning this repo, you could also
 - Download the [install-windows.ps1](setup-development/windows/install-windows.ps1) file (Windows) and run `./install-windows.ps1` in PowerShell as a normal user, and accept any UAC prompts that pop-up.
     - The installation should take around 8 minutes. If an installer doesn't pop up, don't be alarmed.
