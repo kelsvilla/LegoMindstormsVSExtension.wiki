@@ -2,7 +2,7 @@
 The Line Highlighter feature is customizable. Changes to the highlighter's appearance can be done through your `settings.json` or through the settings window.
 Before running Mind Reader for the first time it is recommended to add the following code block to your `settings.json` file
 
-### Configure through settings.json
+## Configure through settings.json
 1. Launch VS Code
 2. Open the `Command Palette` by pressing **Ctrl + Shift + P** (Windows) / **Cmd + Shift + P** (Mac)
 3. The Command Palette should appear at the top of your screen ready for you to type
@@ -45,7 +45,7 @@ After adding the code block, the `settings.json` file should look similar to thi
 7. Save and close `settings.json`
     - The values are set to the default values and can be changed here manually. Changes made directly in the settings.json will take effect automatically.
 
-### Configure through Settings Window
+## Configure through Settings Window
 1. Open the settings window 
     - Windows: Ctrl + , or File -> Preferences -> Settings
     - Mac: Command + , or Code -> Settings -> Settings
@@ -54,7 +54,7 @@ After adding the code block, the `settings.json` file should look similar to thi
 4. Close the settings window
     - You may need to restart VS Code to apply the changes
 
-### Line Highlighter Settings Table
+## Line Highlighter Settings Table
 | **Item**               | **Description**                                              | **Accepted Value**                                                           | **Default Values** |
 |------------------------|-------------------------------------------------------|------------------------------------------------------------------------------|--------------------|
 | **isEnabled**          | Enable/Disables the line highlighter                  | boolean                                                                      | true               |
