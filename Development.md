@@ -33,3 +33,9 @@ For other platforms, or to install the extension manually, check out our [Develo
 
 See the Visual Studio Code [getting started](https://code.visualstudio.com/api/get-started/your-first-extension)
 API page if you need more help.
+
+# PR Checklist
+Here's a list of things you should do before pushing a PR
+1. Do you know if the feature works? Run the extension on a debugger and test what you added. No matter how small the change, test it.
+2. Do your tests pass? Run `npm run test` to test your unit tests.
+3. Is your code formatted? Run `npm run format` to format. You can tell if your file has been changed by checking if the file name is white. If it's gray, then it was unchanged.
