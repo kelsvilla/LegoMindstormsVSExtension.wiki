@@ -38,4 +38,4 @@ API page if you need more help.
 Here's a list of things you should do before pushing a PR
 1. Do you know if the feature works? Run the extension on a debugger and test what you added. No matter how small the change, test it.
 2. Do your tests pass? Run `npm run test` to test your unit tests.
-3. Is your code formatted? Run `npm run format` to format. You can tell if your file has been changed by checking if the file name is white. If it's gray, then it was unchanged.
+3. Is your code formatted? Run `npm run format` to format all files. You can tell if your file has been changed by checking if the name is white. If it's gray, then it was unchanged.
