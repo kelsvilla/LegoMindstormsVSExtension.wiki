@@ -1,4 +1,3 @@
-# Developer Dependencies
 # Development environment setup guide
 ## Windows 10 or 11
 1. Clone this repo
