@@ -1,5 +1,5 @@
 # Development environment setup guide
-## Windows 10 or 11
+### Windows 10 or 11
 1. Clone this repo
 2. Open a terminal to the root directory
     - You can achieve that by doing one of the following:
@@ -8,7 +8,7 @@
         - Typing "cmd" in the address bar of the directory in File Explorer
 3. Run `npm i`
 
-## macOS
+### macOS
 1. Clone this repo
 2. Open a terminal to the root directory
     - You can achieve that by doing one of the following:
