@@ -1,4 +1,3 @@
-# PR Checklist
 Here's a list of things you should do before pushing a PR
 1. Do you know if the feature works? Run the extension on a debugger and test what you added. No matter how small the change, test it.
 2. Do you have some sort of demo? This can be a before/after photo or a video showcasing your change. This is important so that everyone knows what to expect from your change and how it works. If you want, you can attach your photo/video to a Trello card or PR.
