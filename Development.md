@@ -33,3 +33,6 @@ For other platforms, or to install the extension manually, check out our [Develo
 
 See the Visual Studio Code [getting started](https://code.visualstudio.com/api/get-started/your-first-extension)
 API page if you need more help.
+
+# Notes
+Be sure to checkout [PR Checklist](https://github.com/kelsvilla/LegoMindstormsVSExtension/wiki/PR-Checklist) to learn what to look out for when you make a pull request.
