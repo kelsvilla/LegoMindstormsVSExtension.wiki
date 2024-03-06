@@ -19,6 +19,7 @@ List of available keybinds:
 |Select Number of Leading White Spaces|Ctrl+Shift+/ W|
 |Start Voice Commands|Ctrl+Shift+/ V|
 |Go to Syntax Errors|Ctrl+Shift+Space|
+|Toggle Sound Cues|Ctrl+Shift+/ T|
 
 # Contents to add
 - Line Highlighter config
