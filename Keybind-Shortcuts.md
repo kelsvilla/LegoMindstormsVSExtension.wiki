@@ -17,4 +17,4 @@ List of available keybinds:
 |Start Voice Commands|Ctrl+Shift+/ V|
 |Go to Syntax Errors|Ctrl+Shift+Space|
 |Toggle Sound Cues|Ctrl+Shift+/ T|
-|Toggle Line Highlighter on and off|Ctrl+Shift+H|
+|Toggle Line Highlighter on and off|Ctrl+Shift+/ H|
